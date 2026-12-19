@@ -1,0 +1,25 @@
+MicroBioFlow Studio Software License
+
+Copyright (c) 2026 J.M. Lahiru Kavinda.
+
+You may run and use the unmodified software free of charge for academic
+and commercial purposes. You may download or make copies needed for
+your own authorized use. You may use and publish figures you create
+with the software, subject to any third-party rights in content you add.
+
+You must obtain the copyright holder's prior written permission to
+modify the software, or to publish, redistribute, or rehost any copy of
+the software, whether modified or unmodified. Share the official
+project link to direct others to the authorized release.
+
+This license applies to the original MicroBioFlow Studio software.
+Third-party components remain subject to their own terms. This license
+does not grant separate rights to extract or redistribute bundled
+artwork, or to reuse the documentation. Rights granted by applicable
+law and by the hosting platform's terms continue to apply.
+
+Requests for written permission:
+https://lahirukavinda.com/contact/
+
+The software is provided as is, without warranty to the extent
+permitted by applicable law.

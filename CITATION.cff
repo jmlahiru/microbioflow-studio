@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use MicroBioFlow Studio in your research, please cite the software release you used."
+title: "MicroBioFlow Studio v1.0.0: Browser-Based Software for Visualizing Experimental Workflows and Preparing Methods Figures in Microbiology"
+type: software
+version: 1.0.0
+doi: 10.5281/zenodo.25127532
+date-released: 2026-12-12
+repository-code: https://github.com/jmlahiru/microbioflow-studio
+authors:
+  - family-names: Kavinda
+    given-names: J.M. Lahiru
+url: https://lahirukavinda.com/tools/microbioflow/
